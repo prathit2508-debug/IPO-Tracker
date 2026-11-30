@@ -1,18 +1,36 @@
 {
- "updated": "2026-11-28T04:21+05:30",
+ "updated": "2026-12-01T05:29+05:30",
  "sme_registry": "ok",
  "excluded": {
+  "BONLON-RE": {
+   "name": "Bonlon Industries Limited-RE",
+   "listing_date": "2026-12-02",
+   "isin": "INE0B9A20018",
+   "reason": "Listing date is in the future"
+  },
+  "INFINIUM": {
+   "name": "Infinium Pharmachem Limited",
+   "listing_date": "2026-12-02",
+   "isin": "INE0MRE01011",
+   "reason": "Listing date is in the future"
+  },
   "OLIL": {
    "name": "Oneclick Logistics India Limited",
    "listing_date": "2026-11-26",
    "isin": "INE0OPS01011",
    "reason": "Was listed on the SME board earlier (SME upgrade)"
   },
-  "PRAXIS-RE3": {
-   "name": "Praxis Home Retail Limited-RE",
-   "listing_date": "2026-11-27",
-   "isin": "INE546Y20048",
+  "SMLMAH-RE": {
+   "name": "SML Mahindra Limited-RE",
+   "listing_date": "2026-12-01",
+   "isin": "INE294B20019",
    "reason": "Rights entitlement / partly-paid security"
+  },
+  "SPECTSTM": {
+   "name": "Spectrum Talent Management Limited",
+   "listing_date": "2026-12-01",
+   "isin": "INE0OL001018",
+   "reason": "Was listed on the SME board earlier (SME upgrade)"
   },
   "LANCER": {
    "name": "Lancer Container Lines Limited",
@@ -22,6 +40,11 @@
   "BLUECLOUDS": {
    "name": "Blue Cloud Softech Solutions Limited",
    "listing_date": "2026-11-25",
+   "reason": "Traded before its listing date (SME upgrade / relisting)"
+  },
+  "MAFATIND": {
+   "name": "Mafatlal Industries Limited",
+   "listing_date": "2026-11-30",
    "reason": "Traded before its listing date (SME upgrade / relisting)"
   }
  }

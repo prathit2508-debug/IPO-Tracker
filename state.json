@@ -517,10 +517,18 @@
    "name": "HEG Limited",
    "listing_date": "2026-11-27",
    "isin": "INE0Y9J01020",
-   "status": "tracking",
-   "reason": "",
-   "days": {},
-   "pending": true
+   "status": "stopped",
+   "reason": "Day 1 closed red",
+   "days": {
+    "1": {
+     "date": "2026-11-27",
+     "open": 587.0,
+     "low": 557.65,
+     "close": 557.65,
+     "result": "red"
+    }
+   },
+   "pending": false
   },
   "MAHACOAL": {
    "name": "Mahanadi Coalfields Limited",
@@ -597,6 +605,11 @@
   "BLUECLOUDS": {
    "name": "Blue Cloud Softech Solutions Limited",
    "listing_date": "2026-11-25",
+   "reason": "Traded before its listing date (SME upgrade / relisting)"
+  },
+  "MAFATIND": {
+   "name": "Mafatlal Industries Limited",
+   "listing_date": "2026-11-30",
    "reason": "Traded before its listing date (SME upgrade / relisting)"
   }
  },
