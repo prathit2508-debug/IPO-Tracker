@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-01T10:22+05:30",
+ "updated": "2026-12-02T14:14+05:30",
  "sme_registry": "ok",
  "excluded": {
   "BONLON-RE": {
    "name": "Bonlon Industries Limited-RE",
    "listing_date": "2026-12-02",
    "isin": "INE0B9A20018",
-   "reason": "Listing date is in the future"
+   "reason": "Rights entitlement / partly-paid security"
   },
   "INFINIUM": {
    "name": "Infinium Pharmachem Limited",
    "listing_date": "2026-12-02",
    "isin": "INE0MRE01011",
-   "reason": "Listing date is in the future"
+   "reason": "Was listed on the SME board earlier (SME upgrade)"
   },
   "OLIL": {
    "name": "Oneclick Logistics India Limited",
