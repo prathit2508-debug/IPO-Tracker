@@ -538,6 +538,15 @@
    "reason": "",
    "days": {},
    "pending": true
+  },
+  "FOODLINK": {
+   "name": "Foodlink F&B Holdings (India) Limited",
+   "listing_date": "2026-12-03",
+   "isin": "INE0PJD01021",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": true
   }
  },
  "notifications": [
