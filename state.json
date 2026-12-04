@@ -499,10 +499,18 @@
    "name": "Mitsu Chem Plast Limited",
    "listing_date": "2026-11-25",
    "isin": "INE317V01016",
-   "status": "tracking",
-   "reason": "",
-   "days": {},
-   "pending": true
+   "status": "stopped",
+   "reason": "Day 1 closed red",
+   "days": {
+    "1": {
+     "date": "2026-11-25",
+     "open": 225.0,
+     "low": 215.0,
+     "close": 216.88,
+     "result": "red"
+    }
+   },
+   "pending": false
   },
   "CRYSTALCP": {
    "name": "Crystal Crop Protection Limited",
@@ -543,10 +551,18 @@
    "name": "Foodlink F&B Holdings (India) Limited",
    "listing_date": "2026-12-03",
    "isin": "INE0PJD01021",
-   "status": "tracking",
-   "reason": "",
-   "days": {},
-   "pending": true
+   "status": "stopped",
+   "reason": "Day 1 closed red",
+   "days": {
+    "1": {
+     "date": "2026-12-03",
+     "open": 192.0,
+     "low": 186.35,
+     "close": 191.68,
+     "result": "red"
+    }
+   },
+   "pending": false
   }
  },
  "notifications": [
@@ -1213,7 +1229,8 @@
    "VPFL",
    "IEML-RE1",
    "WATRANA",
-   "SHREESIDHI"
+   "SHREESIDHI",
+   "AIRPRO"
   ],
   "isins": []
  }
