@@ -438,6 +438,24 @@
    "status": "tracking",
    "reason": "",
    "days": {},
+   "pending": true
+  },
+  "MONOMARK": {
+   "name": "Monomark Engineering (India) Limited",
+   "listing_date": "2026-12-09",
+   "isin": "INE1WHW01011",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
+  },
+  "SWARA": {
+   "name": "Swara Baby Products Limited",
+   "listing_date": "2026-12-09",
+   "isin": "INE1CDT01026",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
    "pending": false
   }
  },
