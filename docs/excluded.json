@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:36+05:30",
+ "updated": "2026-12-08T05:56+05:30",
  "sme_registry": "ok",
  "excluded": {
   "BONLON-RE": {
@@ -19,12 +19,6 @@
    "listing_date": "2026-11-26",
    "isin": "INE0OPS01011",
    "reason": "Was listed on the SME board earlier (SME upgrade)"
-  },
-  "SMLMAH-RE": {
-   "name": "SML Mahindra Limited-RE",
-   "listing_date": "2026-12-01",
-   "isin": "INE294B20019",
-   "reason": "Rights entitlement / partly-paid security"
   },
   "SPECTSTM": {
    "name": "Spectrum Talent Management Limited",
