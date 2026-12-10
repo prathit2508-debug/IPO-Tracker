@@ -447,12 +447,21 @@
    "status": "tracking",
    "reason": "",
    "days": {},
-   "pending": false
+   "pending": true
   },
   "SWARA": {
    "name": "Swara Baby Products Limited",
    "listing_date": "2026-12-09",
    "isin": "INE1CDT01026",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": true
+  },
+  "ENCUBE": {
+   "name": "Encube Ethicals Limited",
+   "listing_date": "2026-12-10",
+   "isin": "INE302V01026",
    "status": "tracking",
    "reason": "",
    "days": {},
