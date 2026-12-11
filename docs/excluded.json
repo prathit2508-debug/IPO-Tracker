@@ -1,30 +1,12 @@
 {
- "updated": "2026-12-10T10:40+05:30",
+ "updated": "2026-12-11T09:47+05:30",
  "sme_registry": "ok",
  "excluded": {
-  "BONLON-RE": {
-   "name": "Bonlon Industries Limited-RE",
-   "listing_date": "2026-12-02",
-   "isin": "INE0B9A20018",
-   "reason": "Rights entitlement / partly-paid security"
-  },
   "INFINIUM": {
    "name": "Infinium Pharmachem Limited",
    "listing_date": "2026-12-02",
    "isin": "INE0MRE01011",
    "reason": "Was listed on the SME board earlier (SME upgrade)"
-  },
-  "OLIL": {
-   "name": "Oneclick Logistics India Limited",
-   "listing_date": "2026-11-26",
-   "isin": "INE0OPS01011",
-   "reason": "Was listed on the SME board earlier (SME upgrade)"
-  },
-  "SKCIL": {
-   "name": "Shri Keshav Cements and Infra Limited",
-   "listing_date": "2026-12-11",
-   "isin": "INE260E01014",
-   "reason": "Listing date is in the future"
   },
   "SPECTSTM": {
    "name": "Spectrum Talent Management Limited",

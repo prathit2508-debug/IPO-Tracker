@@ -465,6 +465,51 @@
    "status": "tracking",
    "reason": "",
    "days": {},
+   "pending": true
+  },
+  "INTEGRIS": {
+   "name": "Integris Medtech Limited",
+   "listing_date": "2026-12-11",
+   "isin": "INE05GT01023",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
+  },
+  "SKCIL": {
+   "name": "Shri Keshav Cements and Infra Limited",
+   "listing_date": "2026-12-11",
+   "isin": "INE260E01014",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
+  },
+  "TIERAMET": {
+   "name": "Tieramet Limited",
+   "listing_date": "2026-12-11",
+   "isin": "INE2S5801018",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
+  },
+  "TMCINDIA": {
+   "name": "TMC Transformers (India) Limited",
+   "listing_date": "2026-12-11",
+   "isin": "INE1EKW01013",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
+  },
+  "TRAVELPLUS": {
+   "name": "Travelstack Tech Limited",
+   "listing_date": "2026-12-11",
+   "isin": "INE077301021",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
    "pending": false
   }
  },
@@ -1134,7 +1179,9 @@
    "WATRANA",
    "SHREESIDHI",
    "AIRPRO",
-   "AJPACK"
+   "AJPACK",
+   "SBTAPES",
+   "SINGLON"
   ],
   "isins": []
  }
