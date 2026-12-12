@@ -1,45 +1,5 @@
 {
  "stocks": {
-  "KHAZANCHI": {
-   "name": "Khazanchi Jewellers Limited",
-   "listing_date": "2026-10-27",
-   "isin": "INE0OWC01011",
-   "status": "done",
-   "reason": "",
-   "days": {
-    "1": {
-     "date": "2026-10-27",
-     "open": 709.8,
-     "low": 709.8,
-     "close": 728.5,
-     "result": "green"
-    },
-    "2": {
-     "date": "2026-10-28",
-     "open": 732.8,
-     "low": 723.0,
-     "close": 729.6,
-     "result": "held"
-    },
-    "3": {
-     "date": "2026-10-29",
-     "open": 733.8,
-     "low": 711.0,
-     "close": 715.65,
-     "result": "held"
-    }
-   },
-   "pending": false
-  },
-  "SUDARSHAN": {
-   "name": "Sudarshan Pharma Industries Limited",
-   "listing_date": "2026-10-27",
-   "isin": "INE00TV01023",
-   "status": "tracking",
-   "reason": "",
-   "days": {},
-   "pending": true
-  },
   "JPL": {
    "name": "Jio Platforms Limited",
    "listing_date": "2026-10-28",
@@ -474,7 +434,7 @@
    "status": "tracking",
    "reason": "",
    "days": {},
-   "pending": false
+   "pending": true
   },
   "SKCIL": {
    "name": "Shri Keshav Cements and Infra Limited",
@@ -483,7 +443,7 @@
    "status": "tracking",
    "reason": "",
    "days": {},
-   "pending": false
+   "pending": true
   },
   "TIERAMET": {
    "name": "Tieramet Limited",
@@ -491,7 +451,15 @@
    "isin": "INE2S5801018",
    "status": "tracking",
    "reason": "",
-   "days": {},
+   "days": {
+    "1": {
+     "date": "2026-12-11",
+     "open": 0.0,
+     "low": 285.3,
+     "close": 285.3,
+     "result": "green"
+    }
+   },
    "pending": false
   },
   "TMCINDIA": {
@@ -500,7 +468,15 @@
    "isin": "INE1EKW01013",
    "status": "tracking",
    "reason": "",
-   "days": {},
+   "days": {
+    "1": {
+     "date": "2026-12-11",
+     "open": 700.0,
+     "low": 700.0,
+     "close": 770.0,
+     "result": "green"
+    }
+   },
    "pending": false
   },
   "TRAVELPLUS": {
@@ -510,7 +486,7 @@
    "status": "tracking",
    "reason": "",
    "days": {},
-   "pending": false
+   "pending": true
   }
  },
  "notifications": [
