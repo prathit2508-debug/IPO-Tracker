@@ -415,7 +415,7 @@
    "status": "tracking",
    "reason": "",
    "days": {},
-   "pending": false
+   "pending": true
   },
   "MILEGEARS": {
    "name": "Milestone Gears Limited",
@@ -424,7 +424,7 @@
    "status": "tracking",
    "reason": "",
    "days": {},
-   "pending": false
+   "pending": true
   },
   "TANFACIND": {
    "name": "Tanfac Industries Limited",
@@ -433,7 +433,7 @@
    "status": "tracking",
    "reason": "",
    "days": {},
-   "pending": false
+   "pending": true
   }
  },
  "notifications": [
