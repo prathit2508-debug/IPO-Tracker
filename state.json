@@ -434,6 +434,24 @@
    "reason": "",
    "days": {},
    "pending": true
+  },
+  "INCRDFIN": {
+   "name": "InCred Holdings Limited",
+   "listing_date": "2026-12-16",
+   "isin": "INE732W01014",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
+  },
+  "VERITASFIN": {
+   "name": "Veritas Finance Limited",
+   "listing_date": "2026-12-16",
+   "isin": "INE448U01011",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
   }
  },
  "notifications": [
@@ -1106,7 +1124,8 @@
    "SBTAPES",
    "SINGLON",
    "SFABTECH",
-   "YOGIRAJ"
+   "YOGIRAJ",
+   "ACOL"
   ],
   "isins": []
  }

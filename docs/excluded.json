@@ -1,17 +1,11 @@
 {
- "updated": "2026-12-15T17:06+05:30",
+ "updated": "2026-12-16T10:29+05:30",
  "sme_registry": "ok",
  "excluded": {
   "INFINIUM": {
    "name": "Infinium Pharmachem Limited",
    "listing_date": "2026-12-02",
    "isin": "INE0MRE01011",
-   "reason": "Was listed on the SME board earlier (SME upgrade)"
-  },
-  "SPECTSTM": {
-   "name": "Spectrum Talent Management Limited",
-   "listing_date": "2026-12-01",
-   "isin": "INE0OL001018",
    "reason": "Was listed on the SME board earlier (SME upgrade)"
   },
   "LANCER": {
