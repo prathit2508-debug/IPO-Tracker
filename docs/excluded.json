@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-16T12:36+05:30",
+ "updated": "2026-12-17T01:43+05:30",
  "sme_registry": "ok",
  "excluded": {
-  "INFINIUM": {
-   "name": "Infinium Pharmachem Limited",
-   "listing_date": "2026-12-02",
-   "isin": "INE0MRE01011",
-   "reason": "Was listed on the SME board earlier (SME upgrade)"
-  },
   "LANCER": {
    "name": "Lancer Container Lines Limited",
    "listing_date": "2026-10-14",
