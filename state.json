@@ -452,6 +452,24 @@
    "reason": "",
    "days": {},
    "pending": true
+  },
+  "FIBE": {
+   "name": "Social Worth Technologies Limited",
+   "listing_date": "2026-12-17",
+   "isin": "INE563X01029",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
+  },
+  "LALBABA": {
+   "name": "Lalbaba Engineering Limited",
+   "listing_date": "2026-12-17",
+   "isin": "INE1EEP01028",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
   }
  },
  "notifications": [
