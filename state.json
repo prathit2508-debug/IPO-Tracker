@@ -430,6 +430,40 @@
    "reason": "",
    "days": {},
    "pending": true
+  },
+  "ATOMBERG": {
+   "name": "Atomberg Technologies Limited",
+   "listing_date": "2026-12-18",
+   "isin": "INE0PF101013",
+   "status": "tracking",
+   "reason": "",
+   "days": {
+    "1": {
+     "date": "2026-12-18",
+     "open": 166.0,
+     "low": 166.0,
+     "close": 178.07,
+     "result": "green"
+    }
+   },
+   "pending": false
+  },
+  "PRISMOYO": {
+   "name": "Oravel Stays Limited",
+   "listing_date": "2026-12-18",
+   "isin": "INE561T01021",
+   "status": "tracking",
+   "reason": "",
+   "days": {
+    "1": {
+     "date": "2026-12-18",
+     "open": 13.5,
+     "low": 13.5,
+     "close": 14.68,
+     "result": "green"
+    }
+   },
+   "pending": false
   }
  },
  "notifications": [
