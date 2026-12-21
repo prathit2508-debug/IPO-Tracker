@@ -1,104 +1,5 @@
 {
  "stocks": {
-  "ENNATURE": {
-   "name": "Ennature Bio Pharma Limited",
-   "listing_date": "2026-11-04",
-   "isin": "INE2WCT01016",
-   "status": "stopped",
-   "reason": "Day 1 closed red",
-   "days": {
-    "1": {
-     "date": "2026-11-04",
-     "open": 264.9,
-     "low": 251.7,
-     "close": 251.7,
-     "result": "red"
-    }
-   },
-   "pending": false
-  },
-  "IGLSPIRITS": {
-   "name": "IGL Spirits Limited",
-   "listing_date": "2026-11-04",
-   "isin": "INE2W6901017",
-   "status": "stopped",
-   "reason": "Day 1 low breached on Day 2",
-   "days": {
-    "1": {
-     "date": "2026-11-04",
-     "open": 878.0,
-     "low": 878.0,
-     "close": 921.27,
-     "result": "green"
-    },
-    "2": {
-     "date": "2026-11-05",
-     "open": 967.33,
-     "low": 875.21,
-     "close": 890.14,
-     "result": "breached"
-    }
-   },
-   "pending": false
-  },
-  "MKJEWELS": {
-   "name": "M. K. Sons Fine Jewels Limited",
-   "listing_date": "2026-11-04",
-   "isin": "INE2IXO01012",
-   "status": "stopped",
-   "reason": "Day 1 closed red",
-   "days": {
-    "1": {
-     "date": "2026-11-04",
-     "open": 171.0,
-     "low": 162.0,
-     "close": 162.2,
-     "result": "red"
-    }
-   },
-   "pending": false
-  },
-  "BCSSL": {
-   "name": "Bombay Coated and Special Steels Limited",
-   "listing_date": "2026-11-05",
-   "isin": "INE0XFY01011",
-   "status": "stopped",
-   "reason": "Day 1 low breached on Day 2",
-   "days": {
-    "1": {
-     "date": "2026-11-05",
-     "open": 91.0,
-     "low": 91.0,
-     "close": 94.81,
-     "result": "green"
-    },
-    "2": {
-     "date": "2026-11-06",
-     "open": 90.07,
-     "low": 90.07,
-     "close": 90.07,
-     "result": "breached"
-    }
-   },
-   "pending": false
-  },
-  "BRIGHTOUTD": {
-   "name": "Bright Outdoor Media Limited",
-   "listing_date": "2026-11-06",
-   "isin": "INE0OMI01019",
-   "status": "stopped",
-   "reason": "Day 1 closed red",
-   "days": {
-    "1": {
-     "date": "2026-11-06",
-     "open": 387.5,
-     "low": 345.8,
-     "close": 355.7,
-     "result": "red"
-    }
-   },
-   "pending": false
-  },
   "VEEFIN": {
    "name": "Veefin Solutions Limited",
    "listing_date": "2026-11-11",
@@ -384,7 +285,7 @@
      "result": "green"
     }
    },
-   "pending": false
+   "pending": true
   },
   "PRISMOYO": {
    "name": "Oravel Stays Limited",
@@ -401,7 +302,7 @@
      "result": "green"
     }
    },
-   "pending": false
+   "pending": true
   }
  },
  "notifications": [
