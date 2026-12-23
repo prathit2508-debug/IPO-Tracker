@@ -303,6 +303,40 @@
     }
    },
    "pending": true
+  },
+  "SILLVERTON": {
+   "name": "Sillverton Industries Limited",
+   "listing_date": "2026-12-23",
+   "isin": "INE1C2101020",
+   "status": "tracking",
+   "reason": "",
+   "days": {
+    "1": {
+     "date": "2026-12-23",
+     "open": 71.0,
+     "low": 69.7,
+     "close": 73.39,
+     "result": "green"
+    }
+   },
+   "pending": false
+  },
+  "SVATANTRA": {
+   "name": "Svatantra Microfin Limited",
+   "listing_date": "2026-12-23",
+   "isin": "INE00MX01016",
+   "status": "tracking",
+   "reason": "",
+   "days": {
+    "1": {
+     "date": "2026-12-23",
+     "open": 112.0,
+     "low": 111.0,
+     "close": 112.45,
+     "result": "green"
+    }
+   },
+   "pending": false
   }
  },
  "notifications": [
