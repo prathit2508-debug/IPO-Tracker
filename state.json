@@ -1,22 +1,5 @@
 {
  "stocks": {
-  "VEEFIN": {
-   "name": "Veefin Solutions Limited",
-   "listing_date": "2026-11-11",
-   "isin": "INE0Q0M01015",
-   "status": "stopped",
-   "reason": "Day 1 closed red",
-   "days": {
-    "1": {
-     "date": "2026-11-11",
-     "open": 250.84,
-     "low": 231.05,
-     "close": 247.58,
-     "result": "red"
-    }
-   },
-   "pending": false
-  },
   "JKSHAH": {
    "name": "J.K.Shah Commerce Education Limited",
    "listing_date": "2026-11-18",
@@ -353,7 +336,7 @@
      "result": "green"
     }
    },
-   "pending": false
+   "pending": true
   },
   "CARLINDIA": {
    "name": "Carlsberg India Limited",
@@ -387,7 +370,7 @@
      "result": "green"
     }
    },
-   "pending": false
+   "pending": true
   },
   "UJINPHARMA": {
    "name": "Ujin Pharma Limited",
@@ -401,6 +384,23 @@
      "open": 166.0,
      "low": 161.25,
      "close": 166.86,
+     "result": "green"
+    }
+   },
+   "pending": true
+  },
+  "ANJALILAB": {
+   "name": "Anjali LabTech Limited",
+   "listing_date": "2026-12-28",
+   "isin": "INE1L8901028",
+   "status": "tracking",
+   "reason": "",
+   "days": {
+    "1": {
+     "date": "2026-12-28",
+     "open": 807.4,
+     "low": 807.4,
+     "close": 837.35,
      "result": "green"
     }
    },

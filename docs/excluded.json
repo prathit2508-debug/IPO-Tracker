@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-26T01:30+05:30",
+ "updated": "2026-12-29T02:56+05:30",
  "sme_registry": "ok",
  "excluded": {
+  "CAMLIN-RE1": {
+   "name": "Camlin Fine Sciences Limited-RE",
+   "listing_date": "2026-12-28",
+   "isin": "INE052I20024",
+   "reason": "Rights entitlement / partly-paid security"
+  },
   "LANCER": {
    "name": "Lancer Container Lines Limited",
    "listing_date": "2026-10-14",
