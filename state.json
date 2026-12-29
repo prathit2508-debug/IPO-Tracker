@@ -404,7 +404,7 @@
      "result": "green"
     }
    },
-   "pending": false
+   "pending": true
   }
  },
  "notifications": [
@@ -1087,7 +1087,8 @@
    "WCART-RE",
    "ADD",
    "DASRA",
-   "HARITIND"
+   "HARITIND",
+   "ECOFUEL"
   ],
   "isins": []
  }
