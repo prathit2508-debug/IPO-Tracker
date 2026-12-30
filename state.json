@@ -405,6 +405,57 @@
     }
    },
    "pending": true
+  },
+  "KBUILD": {
+   "name": "Krishna Buildspace Limited",
+   "listing_date": "2026-12-30",
+   "isin": "INE1L6W01015",
+   "status": "stopped",
+   "reason": "Day 1 closed red",
+   "days": {
+    "1": {
+     "date": "2026-12-30",
+     "open": 138.99,
+     "low": 132.05,
+     "close": 132.21,
+     "result": "red"
+    }
+   },
+   "pending": false
+  },
+  "SDE": {
+   "name": "Sagar Defence Engineering Limited",
+   "listing_date": "2026-12-30",
+   "isin": "INE0H1W01021",
+   "status": "stopped",
+   "reason": "Day 1 closed red",
+   "days": {
+    "1": {
+     "date": "2026-12-30",
+     "open": 105.0,
+     "low": 94.75,
+     "close": 97.11,
+     "result": "red"
+    }
+   },
+   "pending": false
+  },
+  "SUPREET": {
+   "name": "Supreet Chemicals Limited",
+   "listing_date": "2026-12-30",
+   "isin": "INE0LDS01021",
+   "status": "stopped",
+   "reason": "Day 1 closed red",
+   "days": {
+    "1": {
+     "date": "2026-12-30",
+     "open": 153.0,
+     "low": 141.03,
+     "close": 143.38,
+     "result": "red"
+    }
+   },
+   "pending": false
   }
  },
  "notifications": [
