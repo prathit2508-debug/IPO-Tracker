@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:45+05:30",
+ "updated": "2027-01-01T00:05+05:30",
  "sme_registry": "ok",
  "excluded": {
   "CAMLIN-RE1": {
@@ -7,12 +7,6 @@
    "listing_date": "2026-12-28",
    "isin": "INE052I20024",
    "reason": "Rights entitlement / partly-paid security"
-  },
-  "TITANSEC": {
-   "name": "Titan Securities Limited",
-   "listing_date": "2027-01-01",
-   "isin": "INE090D01017",
-   "reason": "Listing date is in the future"
   },
   "LANCER": {
    "name": "Lancer Container Lines Limited",

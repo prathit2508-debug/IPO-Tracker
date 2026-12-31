@@ -456,6 +456,15 @@
     }
    },
    "pending": false
+  },
+  "TITANSEC": {
+   "name": "Titan Securities Limited",
+   "listing_date": "2027-01-01",
+   "isin": "INE090D01017",
+   "status": "tracking",
+   "reason": "",
+   "days": {},
+   "pending": false
   }
  },
  "notifications": [
