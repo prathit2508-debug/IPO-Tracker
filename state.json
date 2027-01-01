@@ -463,7 +463,15 @@
    "isin": "INE090D01017",
    "status": "tracking",
    "reason": "",
-   "days": {},
+   "days": {
+    "1": {
+     "date": "2027-01-01",
+     "open": 35.0,
+     "low": 35.0,
+     "close": 37.43,
+     "result": "green"
+    }
+   },
    "pending": false
   }
  },
